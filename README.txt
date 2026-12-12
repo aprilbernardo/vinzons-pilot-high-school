@@ -1,5 +1,5 @@
-VINZONS PILOT HIGH SCHOOL WEBSITE - Web Systems Final Output
-=============================================================
+VINZONS PILOT HIGH SCHOOL WEBSITE
+=================================
 
 FILES (5 pages)
   index.html           - Home: banner, stats, about, SHS strands, news, Husay Sining video
@@ -15,10 +15,9 @@ HOW TO OPEN
   Open the folder in VS Code, then double-click index.html
   (or use the Live Server extension).
 
-TO DO BEFORE SUBMITTING
+HOW TO UPDATE
   1. To change a picture, replace the file in the images folder and keep
      the SAME file name (example: campus.webp) so nothing breaks.
-  2. Replace [Your Name] in the footer of every page.
 
 DESIGN FEATURES (all plain CSS, no JavaScript)
   - Colors are saved as CSS variables in :root (--blue, --navy, --gold).
